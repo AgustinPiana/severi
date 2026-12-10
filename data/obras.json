@@ -1,0 +1,157 @@
+{
+  "_nota": "Datos de ejemplo para la maqueta. Títulos de grabados, años, ediciones, medidas y precios son ilustrativos: confirmarlos con la familia. Para usar una foto real, subila a /public/obras/ y poné su ruta en 'imagen' (ej. '/obras/estacion-quilmes.jpg').",
+  "grabados": [
+    {
+      "slug": "bandoneonista",
+      "titulo": "Bandoneonista",
+      "tecnica": "Aguafuerte",
+      "anio": 1978,
+      "papel": "50 × 35 cm",
+      "huella": "30 × 22 cm",
+      "ejemplar": 12,
+      "tirada": 50,
+      "estado": "disponible",
+      "precio": 420000,
+      "tema": "tango",
+      "imagen": null,
+      "descripcion": "El fuelle abierto y la cabeza gacha: una de las figuras que Severi volvió a dibujar toda su vida. Línea nerviosa, entintado profundo y el blanco del papel trabajando como luz."
+    },
+    {
+      "slug": "billar-del-bajo",
+      "titulo": "Billar del Bajo",
+      "tecnica": "Litografía",
+      "anio": 1984,
+      "papel": "56 × 38 cm",
+      "huella": "44 × 30 cm",
+      "ejemplar": 7,
+      "tirada": 30,
+      "estado": "disponible",
+      "precio": 560000,
+      "tema": "billares",
+      "imagen": null,
+      "descripcion": "La mesa verde vista desde arriba, los tacos cruzados y los parroquianos esperando turno. El billar como escena social del barrio, uno de sus temas más queridos."
+    },
+    {
+      "slug": "la-murga",
+      "titulo": "La murga",
+      "tecnica": "Xilografía",
+      "anio": 1972,
+      "papel": "45 × 60 cm",
+      "huella": "35 × 50 cm",
+      "ejemplar": 3,
+      "tirada": 20,
+      "estado": "ultimo",
+      "precio": 650000,
+      "tema": "murga",
+      "imagen": null,
+      "descripcion": "Taco de madera tallado a gubia: levitas, galeras y el bombo marcando el paso. La veta de la madera queda impresa y le da al carnaval un pulso casi sonoro."
+    },
+    {
+      "slug": "payaso-con-trompeta",
+      "titulo": "Payaso con trompeta",
+      "tecnica": "Aguafuerte y aguatinta",
+      "anio": 1990,
+      "papel": "40 × 30 cm",
+      "huella": "25 × 20 cm",
+      "ejemplar": 22,
+      "tirada": 40,
+      "estado": "vendido",
+      "precio": 380000,
+      "tema": "circo",
+      "imagen": null,
+      "descripcion": "El circo de pueblo en clave melancólica. La aguatinta arma las sombras del rostro y la trompeta se recorta en blanco."
+    },
+    {
+      "slug": "hinchada",
+      "titulo": "Hinchada",
+      "tecnica": "Xilografía a dos tacos",
+      "anio": 1986,
+      "papel": "50 × 70 cm",
+      "huella": "40 × 60 cm",
+      "ejemplar": 18,
+      "tirada": 25,
+      "estado": "disponible",
+      "precio": 590000,
+      "tema": "fútbol",
+      "imagen": null,
+      "descripcion": "La tribuna como una sola masa de brazos y banderas. Impresa con dos tacos, negro y rojo, el año del Mundial de México."
+    },
+    {
+      "slug": "ribera-de-quilmes",
+      "titulo": "Ribera de Quilmes",
+      "tecnica": "Litografía",
+      "anio": 1995,
+      "papel": "38 × 56 cm",
+      "huella": "30 × 46 cm",
+      "ejemplar": 31,
+      "tirada": 50,
+      "estado": "disponible",
+      "precio": 460000,
+      "tema": "Quilmes",
+      "imagen": null,
+      "descripcion": "El río ancho y marrón, los sauces y los pescadores de la costa. Quilmes mirado desde la orilla, con el horizonte bajo y el cielo enorme."
+    }
+  ],
+  "laminas": [
+    {
+      "slug": "estacion-quilmes",
+      "titulo": "Estación Quilmes",
+      "original": "Óleo",
+      "anio": null,
+      "tema": "Quilmes",
+      "destacada": true,
+      "imagen": null,
+      "descripcion": "La obra que ya se reprodujo en serigrafías en vida del artista, bajo la supervisión de su esposa, Giugliana Fiorini. El andén, los techos de chapa y el color de la tarde sobre la estación."
+    },
+    {
+      "slug": "concierto-de-bandoneon",
+      "titulo": "Concierto de bandoneón",
+      "original": "Pintura",
+      "anio": null,
+      "tema": "tango",
+      "imagen": null,
+      "descripcion": "Obra elegida por el Correo Argentino para una de sus estampillas. El bandoneón en primer plano, como un personaje más."
+    },
+    {
+      "slug": "el-organillero",
+      "titulo": "El organillero",
+      "original": "Pintura",
+      "anio": null,
+      "tema": "barrio",
+      "imagen": null,
+      "descripcion": "También llevada a estampilla por el Correo Argentino. El organito, la cotorra de la suerte y la calle de barrio que se detiene a escuchar."
+    },
+    {
+      "slug": "la-cerveceria",
+      "titulo": "La cervecería",
+      "original": "Óleo",
+      "anio": null,
+      "tema": "Quilmes",
+      "imagen": null,
+      "descripcion": "Las chimeneas y el ladrillo de la cervecería, el paisaje industrial que le da nombre y olor a Quilmes."
+    },
+    {
+      "slug": "rambla",
+      "titulo": "La rambla",
+      "original": "Óleo",
+      "anio": null,
+      "tema": "Quilmes",
+      "imagen": null,
+      "descripcion": "Domingo en la costanera: el paseo, los bancos y el río al fondo, pintados con el amarillo y el azul a pleno."
+    },
+    {
+      "slug": "pareja-de-tango",
+      "titulo": "Pareja de tango",
+      "original": "Óleo",
+      "anio": null,
+      "tema": "tango",
+      "imagen": null,
+      "descripcion": "Dos figuras que son una sola, el corte y la quebrada. El tango según Severi: sin postal, con fuerza."
+    }
+  ],
+  "formatosLamina": [
+    { "id": "a4", "nombre": "Chica", "medida": "21 × 30 cm", "precio": 48000 },
+    { "id": "a3", "nombre": "Mediana", "medida": "30 × 42 cm", "precio": 78000 },
+    { "id": "a2", "nombre": "Grande", "medida": "42 × 60 cm", "precio": 125000 }
+  ]
+}

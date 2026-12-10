@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aldo Severi — obra gráfica y láminas (maqueta)
 
-## Getting Started
+Maqueta funcional de una tienda para la obra de Aldo Severi (La Boca 1928 – Quilmes 2005).
+Next.js (App Router) + Tailwind CSS. Lista para Vercel: importar el repo y deployar, sin variables de entorno.
 
-First, run the development server:
+## Qué es real y qué es de muestra
+
+- **Imágenes**: todas son provisorias, generadas por código (`components/Lienzo.tsx`). No son obras de Severi.
+- **Datos**: los títulos de los grabados, años, ediciones, medidas y precios son ilustrativos. Los datos biográficos sí son reales.
+- **Pagos**: el checkout es una simulación. No se cobra nada.
+- **Contacto**: el email, Instagram y WhatsApp del pie son de ejemplo.
+
+## Editar las obras
+
+Todo está en [`data/obras.json`](data/obras.json):
+
+- `grabados`: obra gráfica original. `estado` puede ser `disponible`, `ultimo` o `vendido`.
+- `laminas`: reproducciones. Todas usan los tamaños y precios de `formatosLamina`.
+- Para usar una foto real, subila a `public/obras/` y poné su ruta en `imagen`, por ejemplo `"/obras/estacion-quilmes.jpg"`.
+
+## Mercado Pago
+
+Ya está todo preparado en [`lib/mercadopago.ts`](lib/mercadopago.ts) y [`app/api/checkout/route.ts`](app/api/checkout/route.ts).
+La API recalcula los precios desde el JSON, así que el navegador nunca define cuánto se cobra.
+Para activarlo: `npm install mercadopago`, cargar `MP_ACCESS_TOKEN` y `NEXT_PUBLIC_SITE_URL` en Vercel y descomentar el bloque de `crearPreferencia`.
+
+## Desarrollo
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
