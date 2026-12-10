@@ -1,5 +1,5 @@
 {
-  "_nota": "Datos de ejemplo para la maqueta. Títulos de grabados, años, ediciones, medidas y precios son ilustrativos: confirmarlos con la familia. Para usar una foto real, subila a /public/obras/ y poné su ruta en 'imagen' (ej. '/obras/estacion-quilmes.jpg').",
+  "_nota": "Datos de ejemplo para la maqueta. Grabados: títulos, años, ediciones, medidas, precios e imágenes son ilustrativos. Láminas: las imágenes son obras de Severi tomadas de internet; los títulos son descriptivos ('tituloAConfirmar'), hay que confirmarlos con la familia. Para cambiar una foto, subila a /public/obras/ y poné su ruta en 'imagen'.",
   "grabados": [
     {
       "slug": "bandoneonista",
@@ -96,62 +96,143 @@
     {
       "slug": "estacion-quilmes",
       "titulo": "Estación Quilmes",
+      "tituloAConfirmar": false,
       "original": "Óleo",
       "anio": null,
       "tema": "Quilmes",
-      "destacada": true,
-      "imagen": null,
-      "descripcion": "La obra que ya se reprodujo en serigrafías en vida del artista, bajo la supervisión de su esposa, Giugliana Fiorini. El andén, los techos de chapa y el color de la tarde sobre la estación."
-    },
-    {
-      "slug": "concierto-de-bandoneon",
-      "titulo": "Concierto de bandoneón",
-      "original": "Pintura",
-      "anio": null,
-      "tema": "tango",
-      "imagen": null,
-      "descripcion": "Obra elegida por el Correo Argentino para una de sus estampillas. El bandoneón en primer plano, como un personaje más."
-    },
-    {
-      "slug": "el-organillero",
-      "titulo": "El organillero",
-      "original": "Pintura",
-      "anio": null,
-      "tema": "barrio",
-      "imagen": null,
-      "descripcion": "También llevada a estampilla por el Correo Argentino. El organito, la cotorra de la suerte y la calle de barrio que se detiene a escuchar."
+      "imagen": "/obras/estacion-quilmes.jpg",
+      "descripcion": "La obra que ya se reprodujo en serigrafías en vida del artista, bajo la supervisión de su esposa, Giugliana Fiorini. El andén, el cartel de la estación, la locomotora llegando y la gente esperando, todo en un mismo color encendido.",
+      "destacada": true
     },
     {
       "slug": "la-cerveceria",
       "titulo": "La cervecería",
-      "original": "Óleo",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
       "anio": null,
       "tema": "Quilmes",
-      "imagen": null,
-      "descripcion": "Las chimeneas y el ladrillo de la cervecería, el paisaje industrial que le da nombre y olor a Quilmes."
-    },
-    {
-      "slug": "rambla",
-      "titulo": "La rambla",
-      "original": "Óleo",
-      "anio": null,
-      "tema": "Quilmes",
-      "imagen": null,
-      "descripcion": "Domingo en la costanera: el paseo, los bancos y el río al fondo, pintados con el amarillo y el azul a pleno."
+      "imagen": "/obras/la-cerveceria.jpg",
+      "descripcion": "La fachada de la Cervecería Quilmes, las chimeneas y los ciclistas pasando adelante. El paisaje industrial que le dio nombre a la ciudad en todo el país."
     },
     {
       "slug": "pareja-de-tango",
       "titulo": "Pareja de tango",
-      "original": "Óleo",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
       "anio": null,
       "tema": "tango",
-      "imagen": null,
-      "descripcion": "Dos figuras que son una sola, el corte y la quebrada. El tango según Severi: sin postal, con fuerza."
+      "imagen": "/obras/pareja-de-tango.jpg",
+      "descripcion": "Dos figuras que son una sola, abrazadas en el baile. El tango según Severi: sin postal, con fuerza y con el color a pleno."
+    },
+    {
+      "slug": "la-ribera-de-noche",
+      "titulo": "La ribera de noche",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
+      "anio": null,
+      "tema": "Quilmes",
+      "imagen": "/obras/la-ribera-de-noche.jpg",
+      "descripcion": "El viejo muelle sobre el río, de noche, con la luna encendida y los reflejos que se desarman en el agua."
+    },
+    {
+      "slug": "orquesta-tipica",
+      "titulo": "Orquesta típica",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
+      "anio": null,
+      "tema": "tango",
+      "imagen": "/obras/orquesta-tipica.jpg",
+      "descripcion": "Bandoneones, violín, piano y contrabajo: la orquesta típica pintada en azules, con los músicos fundidos con sus instrumentos."
+    },
+    {
+      "slug": "la-tribuna",
+      "titulo": "La tribuna",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
+      "anio": null,
+      "tema": "fútbol",
+      "imagen": "/obras/la-tribuna.jpg",
+      "descripcion": "El equipo posando con los brazos cruzados y, detrás, la tribuna llena: cientos de caras que forman una sola hinchada. A la izquierda, un hombre sostiene el banderín del QAC."
+    },
+    {
+      "slug": "noche-de-tango",
+      "titulo": "Noche de tango",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
+      "anio": null,
+      "tema": "tango",
+      "imagen": "/obras/noche-de-tango.jpg",
+      "descripcion": "Una pareja bailando bajo la luna mientras el bandoneonista toca en la vereda. Plateados y azules de madrugada."
+    },
+    {
+      "slug": "el-balneario",
+      "titulo": "El balneario",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
+      "anio": null,
+      "tema": "Quilmes",
+      "imagen": "/obras/el-balneario.jpg",
+      "descripcion": "Un día de verano en la costa: el edificio del balneario, la pileta, los bañistas y el cielo cargado de nubes."
+    },
+    {
+      "slug": "el-equipo",
+      "titulo": "El equipo",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
+      "anio": null,
+      "tema": "fútbol",
+      "imagen": "/obras/el-equipo.jpg",
+      "descripcion": "La foto de equipo con camisetas celestes y blancas, los brazos cruzados y la pelota a los pies, como en las láminas de los álbumes de figuritas."
+    },
+    {
+      "slug": "techos-de-quilmes",
+      "titulo": "Techos de Quilmes",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
+      "anio": null,
+      "tema": "Quilmes",
+      "imagen": "/obras/techos-de-quilmes.jpg",
+      "descripcion": "La ciudad vista desde arriba: techos, galpones y chimeneas en rosas, celestes y violetas."
+    },
+    {
+      "slug": "la-peluqueria",
+      "titulo": "La peluquería",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
+      "anio": null,
+      "tema": "barrio",
+      "imagen": "/obras/la-peluqueria.jpg",
+      "descripcion": "El sillón del peluquero, el espejo y la luz que entra de costado. Una escena de barrio pintada casi en blanco y negro."
+    },
+    {
+      "slug": "naturaleza-muerta",
+      "titulo": "Naturaleza muerta con frutas",
+      "tituloAConfirmar": true,
+      "original": "Pintura",
+      "anio": null,
+      "tema": "naturaleza muerta",
+      "imagen": "/obras/naturaleza-muerta.jpg",
+      "descripcion": "Peras y manzanas sobre una fuente, con la materia espesa y los arabescos del fondo que no dejan quieto el cuadro."
     }
   ],
   "formatosLamina": [
-    { "id": "a4", "nombre": "Chica", "medida": "21 × 30 cm", "precio": 48000 },
-    { "id": "a3", "nombre": "Mediana", "medida": "30 × 42 cm", "precio": 78000 },
-    { "id": "a2", "nombre": "Grande", "medida": "42 × 60 cm", "precio": 125000 }
+    {
+      "id": "a4",
+      "nombre": "Chica",
+      "medida": "21 × 30 cm",
+      "precio": 48000
+    },
+    {
+      "id": "a3",
+      "nombre": "Mediana",
+      "medida": "30 × 42 cm",
+      "precio": 78000
+    },
+    {
+      "id": "a2",
+      "nombre": "Grande",
+      "medida": "42 × 60 cm",
+      "precio": 125000
+    }
   ]
 }

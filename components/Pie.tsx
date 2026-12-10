@@ -30,7 +30,7 @@ export function Pie() {
             <li><Link href="/#preguntas" className="hover:text-papel">Envíos y autenticidad</Link></li>
           </ul>
           <p className="md:text-right">
-            Sitio de muestra: imágenes provisorias, datos y precios ilustrativos.
+            Sitio de muestra: imágenes de referencia, datos y precios ilustrativos.
             <br />
             Diseño: <a href="https://keep-ds.com" target="_blank" rel="noreferrer" className="hover:text-papel">Keep</a>
           </p>

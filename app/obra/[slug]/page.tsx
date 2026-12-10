@@ -6,6 +6,7 @@ import { ZoomObra } from "@/components/ZoomObra";
 import { ComprarGrabado, ComprarLamina } from "@/components/Comprar";
 import { Estado, FichaGrabado, FichaLamina } from "@/components/Fichas";
 import { Filete } from "@/components/Filete";
+import { proporcionDe } from "@/lib/medidas";
 import { buscarObra, formatos, grabados, laminas, todasLasObras } from "@/lib/obras";
 
 export function generateStaticParams() {
@@ -45,17 +46,17 @@ export default async function PaginaObra({ params }: PageProps<"/obra/[slug]">) 
 
         <div className="mt-6 grid gap-10 lg:mt-10 lg:grid-cols-12 lg:gap-16">
           <figure className="lg:col-span-7">
-            <ZoomObra>
+            <ZoomObra proporcion={proporcionDe(obra.imagen)}>
               {esGrabado ? (
                 <Lienzo slug={obra.slug} titulo={obra.titulo} tipo="grabado" tecnica={obra.tecnica} numeracion={`${obra.ejemplar}/${obra.tirada}`} dosTintas={obra.tecnica.includes("dos")} imagen={obra.imagen} prioridad sizes="(min-width: 1024px) 58vw, 100vw" />
               ) : (
-                <Lienzo slug={obra.slug} titulo={obra.titulo} tipo="lamina" imagen={obra.imagen} prioridad sizes="(min-width: 1024px) 58vw, 100vw" />
+                <Lienzo slug={obra.slug} titulo={obra.titulo} tipo="lamina" imagen={obra.imagen} ajuste="contain" prioridad sizes="(min-width: 1024px) 58vw, 100vw" />
               )}
             </ZoomObra>
             <figcaption className="mt-3 flex justify-between text-[0.85rem] text-gris">
               <span className="hidden md:inline">Pasá el cursor para ver el detalle</span>
               <span className="md:hidden">Tocá la imagen para ampliar</span>
-              <span>Imagen provisoria</span>
+              <span>{obra.imagen ? (obra.tipo === "lamina" && obra.tituloAConfirmar ? "Título a confirmar" : "") : "Imagen provisoria"}</span>
             </figcaption>
           </figure>
 

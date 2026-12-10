@@ -25,6 +25,7 @@ export type Lamina = {
   anio: number | null;
   tema: string;
   destacada?: boolean;
+  tituloAConfirmar?: boolean;
   imagen: string | null;
   descripcion: string;
 };

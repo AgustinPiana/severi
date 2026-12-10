@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 
 /** Lupa: al pasar el cursor, la obra se amplía siguiendo el puntero. En táctil, toque para ampliar. */
-export function ZoomObra({ children, proporcion = "aspect-[4/5]" }: { children: React.ReactNode; proporcion?: string }) {
+export function ZoomObra({ children, proporcion }: { children: React.ReactNode; proporcion?: number | null }) {
   const caja = useRef<HTMLDivElement>(null);
   const [zoom, setZoom] = useState(false);
   const [origen, setOrigen] = useState("50% 50%");
@@ -17,7 +17,8 @@ export function ZoomObra({ children, proporcion = "aspect-[4/5]" }: { children: 
   return (
     <div
       ref={caja}
-      className={`relative overflow-hidden bg-papel-2 ${proporcion} ${zoom ? "cursor-zoom-out" : "cursor-zoom-in"}`}
+      className={`relative overflow-hidden bg-papel-2 ${zoom ? "cursor-zoom-out" : "cursor-zoom-in"}`}
+      style={{ aspectRatio: proporcion ?? 0.8, width: `min(100%, calc(82vh * ${proporcion ?? 0.8}))` }}
       onPointerEnter={(e) => e.pointerType === "mouse" && setZoom(true)}
       onPointerLeave={(e) => e.pointerType === "mouse" && setZoom(false)}
       onPointerMove={(e) => mover(e.clientX, e.clientY)}

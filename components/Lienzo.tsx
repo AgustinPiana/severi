@@ -28,12 +28,13 @@ type Props = {
   prioridad?: boolean;
   sizes?: string;
   className?: string;
+  ajuste?: "cover" | "contain";
 };
 
-export function Lienzo({ imagen, titulo, prioridad, sizes = "(min-width: 1024px) 33vw, 100vw", className = "", ...resto }: Props) {
+export function Lienzo({ imagen, titulo, prioridad, sizes = "(min-width: 1024px) 33vw, 100vw", className = "", ajuste = "cover", ...resto }: Props) {
   if (imagen)
     return (
-      <Image src={imagen} alt={titulo} fill sizes={sizes} priority={prioridad} className={`object-cover ${className}`} />
+      <Image src={imagen} alt={titulo} fill sizes={sizes} priority={prioridad} className={`${ajuste === "contain" ? "object-contain" : "object-cover"} ${className}`} />
     );
   return resto.tipo === "grabado" ? (
     <Grabado titulo={titulo} className={className} {...resto} />

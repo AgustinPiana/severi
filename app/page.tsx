@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Lienzo } from "@/components/Lienzo";
 import { Filete, Numero } from "@/components/Filete";
@@ -19,19 +20,19 @@ const LUGARES = [
     slug: "estacion-quilmes",
     titulo: "La estación",
     texto:
-      "El andén, los techos de chapa, la gente que llega y se va. Severi pintó la estación como un escenario de todos los días, con el color de la tarde encima. Es la obra que ya se reprodujo en serigrafías mientras él vivía.",
+      "El andén, el cartel, la locomotora y la gente que llega y se va. Severi pintó la estación como un escenario de todos los días. Es la obra que ya se reprodujo en serigrafías mientras él vivía.",
   },
   {
-    slug: "rambla",
-    titulo: "La ribera y la rambla",
+    slug: "el-balneario",
+    titulo: "La ribera",
     texto:
-      "El río ancho, el paseo de los domingos, los pescadores y los sauces. La costa de Quilmes aparece en sus cuadros con el horizonte bajo y un cielo que ocupa todo.",
+      "El río ancho, el balneario en verano y el muelle de noche. La costa de Quilmes aparece en sus cuadros llena de gente, con un cielo cargado que ocupa medio cuadro.",
   },
   {
     slug: "la-cerveceria",
     titulo: "La cervecería",
     texto:
-      "Chimeneas, ladrillo y el olor a malta que define la ciudad. El paisaje industrial que le dio nombre a Quilmes en todo el país, visto por alguien que lo tenía a pocas cuadras.",
+      "La fachada, las chimeneas y los ciclistas pasando adelante. El paisaje industrial que le dio nombre a Quilmes en todo el país, visto por alguien que lo tenía cerca.",
   },
 ];
 
@@ -85,7 +86,7 @@ export default function Inicio() {
         </div>
 
         <figure className="lg:col-span-7">
-          <Link href={`/obra/${hito.slug}`} className="group relative block aspect-[4/5] overflow-hidden md:aspect-[5/4] lg:aspect-[4/4.4]">
+          <Link href={`/obra/${hito.slug}`} className="group relative block aspect-[6/5] overflow-hidden lg:aspect-[7/6]">
             <div className="absolute inset-0 transition-transform duration-[1200ms] ease-[cubic-bezier(.2,.7,.2,1)] group-hover:scale-[1.03]">
               <Lienzo slug={hito.slug} titulo={hito.titulo} tipo="lamina" imagen={hito.imagen} prioridad sizes="(min-width: 1024px) 58vw, 100vw" />
             </div>
@@ -94,7 +95,7 @@ export default function Inicio() {
             <span>
               <em className="font-serif text-tinta not-italic">{hito.titulo}</em>, óleo
             </span>
-            <span>Imagen provisoria</span>
+            {!hito.imagen && <span>Imagen provisoria</span>}
           </figcaption>
         </figure>
       </section>
@@ -122,10 +123,12 @@ export default function Inicio() {
           </div>
 
           <figure className="lg:col-span-4 lg:col-start-9" data-revelar>
-            <div className="relative grid aspect-[4/5] place-items-center overflow-hidden bg-papel-2">
-              <span className="font-serif text-[9rem] leading-none text-tinta/10 select-none">AS</span>
+            <div className="relative aspect-[6/5] overflow-hidden bg-white">
+              <Image src="/obras/estacion-quilmes-dibujo.jpg" alt="Dibujo a tinta de la estación de Quilmes, firmado por Aldo Severi" fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
             </div>
-            <figcaption className="mt-3 text-[0.85rem] text-gris">Retrato del artista (a solicitar a la familia).</figcaption>
+            <figcaption className="mt-3 text-[0.85rem] text-gris">
+              <span className="font-serif text-tinta">Estación Quilmes</span>, tinta sobre papel. El dibujo fue la base de todo su trabajo.
+            </figcaption>
           </figure>
         </div>
 
@@ -196,7 +199,7 @@ export default function Inicio() {
           </div>
           <div className="self-end lg:col-span-5 lg:col-start-8">
             <p className="text-[1.1rem]">
-              Sus pinturas más queridas, impresas en giclée sobre papel de algodón 308 g, en tres tamaños.
+              Sus pinturas, impresas en giclée sobre papel de algodón 308 g, en tres tamaños.
             </p>
             <table className="mt-5 w-full text-[0.92rem]">
               <tbody>
@@ -213,7 +216,10 @@ export default function Inicio() {
         </div>
         <div className="mt-14 grid grid-cols-2 gap-x-4 gap-y-12 md:grid-cols-3 md:gap-x-8 md:gap-y-16">
           {laminas.map((l, i) => (
-            <div key={l.slug} className={i === 0 ? "col-span-2 md:row-span-2" : ""}>
+            <div
+              key={l.slug}
+              className={i === 0 ? "col-span-2 md:row-span-2" : i === laminas.length - 1 && laminas.length % 2 === 0 ? "col-span-2 md:col-span-1" : ""}
+            >
               <FichaLamina l={l} ancha={i === 0} />
             </div>
           ))}
@@ -240,7 +246,7 @@ export default function Inicio() {
                   className={`group relative block aspect-[5/4] overflow-hidden md:col-span-7 ${i % 2 ? "md:order-2 md:col-start-6" : ""}`}
                 >
                   <div className="absolute inset-0 transition-transform duration-[900ms] ease-[cubic-bezier(.2,.7,.2,1)] group-hover:scale-[1.04]">
-                    <Lienzo slug={lugar.slug} titulo={lugar.titulo} tipo="lamina" sizes="(min-width: 768px) 58vw, 100vw" />
+                    <Lienzo slug={lugar.slug} titulo={lugar.titulo} tipo="lamina" imagen={`/obras/${lugar.slug}.jpg`} sizes="(min-width: 768px) 58vw, 100vw" />
                   </div>
                 </Link>
                 <div className={`md:col-span-5 ${i % 2 ? "md:order-1 md:col-start-1" : ""}`}>
