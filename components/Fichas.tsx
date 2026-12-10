@@ -71,7 +71,7 @@ export function FichaLamina({ l, ancha }: { l: Lamina; ancha?: boolean }) {
         </div>
         <div className="mt-3 md:mt-4 md:flex md:items-baseline md:justify-between md:gap-4">
           <h3 className={`font-serif leading-tight ${ancha ? "text-[1.6rem]" : "text-[1.15rem] md:text-[1.45rem]"}`}>{l.titulo}</h3>
-          <p className="mt-0.5 shrink-0 text-[0.85rem] text-gris tabular-nums md:mt-0 md:text-[0.9rem]">desde {pesos(precioDesde)}</p>
+          <p className="mt-0.5 shrink-0 text-[0.85rem] text-gris tabular-nums md:mt-0 md:text-[0.9rem]">{pesos(precioDesde)}</p>
         </div>
         <p className="mt-1 hidden text-[0.9rem] text-gris md:block">
           Reproducción de {l.original.toLowerCase()} · {l.tema}

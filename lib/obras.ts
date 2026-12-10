@@ -62,7 +62,9 @@ const fmt = new Intl.NumberFormat("es-AR", {
   currency: "ARS",
   maximumFractionDigits: 0,
 });
-export const pesos = (n: number) => fmt.format(n);
+// Precios ocultos en la maqueta: se definen con la familia. Para mostrarlos, devolver fmt.format(n).
+export const pesos = (n: number) => (MOSTRAR_PRECIOS ? fmt.format(n) : "$ xxxx");
+export const MOSTRAR_PRECIOS = false;
 
 /** Precio de un ítem del carrito, calculado siempre desde los datos (nunca desde el cliente). */
 export function precioDeItem(slug: string, formato?: string): number | null {

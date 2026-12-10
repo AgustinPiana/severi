@@ -22,7 +22,7 @@ export function ComprarGrabado({ g }: { g: Grabado }) {
   return (
     <div className="mt-8">
       <p className="font-serif text-4xl tabular-nums">{pesos(g.precio)}</p>
-      <p className="mt-1 text-[0.85rem] text-gris">Hasta 6 cuotas con Mercado Pago · Precio de muestra</p>
+      <p className="mt-1 text-[0.85rem] text-gris">Pagá con Mercado Pago</p>
       {enCarrito ? (
         <Link href="/carrito" className="boton boton-tinta mt-6 w-full sm:w-auto">
           Ya está en tu carrito · Ver carrito
@@ -41,7 +41,6 @@ export function ComprarLamina({ slug, formatos }: { slug: string; formatos: Form
   const { agregar, listo } = useCarrito();
   const [formato, setFormato] = useState(formatos[1]?.id ?? formatos[0].id);
   const [cantidad, setCantidad] = useState(1);
-  const elegido = formatos.find((f) => f.id === formato)!;
 
   return (
     <div className="mt-8">
@@ -66,10 +65,10 @@ export function ComprarLamina({ slug, formatos }: { slug: string; formatos: Form
       <div className="mt-6 flex items-center gap-4">
         <Cantidad valor={cantidad} onChange={setCantidad} />
         <button type="button" disabled={!listo} onClick={() => agregar({ slug, formato }, cantidad)} className="boton boton-tinta flex-1 sm:flex-none">
-          Agregar · {pesos(elegido.precio * cantidad)}
+          Agregar al carrito
         </button>
       </div>
-      <p className="mt-4 text-[0.85rem] text-gris">Se imprime a pedido: sale en 5 a 7 días hábiles. Precio de muestra.</p>
+      <p className="mt-4 text-[0.85rem] text-gris">Se imprime a pedido.</p>
     </div>
   );
 }

@@ -75,7 +75,6 @@ export default async function PaginaObra({ params }: PageProps<"/obra/[slug]">) 
                     ["Papel", obra.papel],
                     ["Huella", obra.huella],
                     ["Ejemplar", `${obra.ejemplar}/${obra.tirada}`],
-                    ["Firma", "Firmado y numerado a lápiz"],
                   ]
                 : [
                     ["Original", obra.original + (obra.anio ? `, ${obra.anio}` : "")],
@@ -100,7 +99,7 @@ export default async function PaginaObra({ params }: PageProps<"/obra/[slug]">) 
             {esGrabado ? <ComprarGrabado g={obra} /> : <ComprarLamina slug={obra.slug} formatos={formatos} />}
 
             <p className="mt-10 border-l-2 border-amarillo pl-4 text-[0.92rem] text-tinta/75">
-              Se entrega con certificado de autenticidad firmado por la familia Severi. Envío a todo el país o retiro sin
+              Se entrega con certificado emitido por la familia Severi. Envío a todo el país o retiro sin
               costo en Quilmes.
             </p>
           </div>

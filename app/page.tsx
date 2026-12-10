@@ -9,7 +9,7 @@ const hito = laminas.find((l) => l.slug === "estacion-quilmes")!;
 
 const LINEA = [
   { anio: "1928", texto: "Nace en La Boca, Buenos Aires." },
-  { anio: "1950", texto: "Egresa de la Academia Nacional de Bellas Artes Prilidiano Pueyrredón." },
+  { anio: "1950", texto: "Egresa de la Academia Prilidiano Pueyrredón." },
   { anio: "Quilmes", texto: "Dirige el Museo Municipal de Artes Visuales «Víctor Roverano» y enseña en la Escuela de Bellas Artes «Carlos Morel»." },
   { anio: "1983", texto: "Representa a la Argentina en la 17ª Bienal de San Pablo." },
   { anio: "2005", texto: "Muere en Quilmes, la ciudad que lo nombró Ciudadano Ilustre." },
@@ -20,7 +20,7 @@ const LUGARES = [
     slug: "estacion-quilmes",
     titulo: "La estación",
     texto:
-      "El andén, el cartel, la locomotora y la gente que llega y se va. Severi pintó la estación como un escenario de todos los días. Es la obra que ya se reprodujo en serigrafías mientras él vivía.",
+      "El andén, el cartel, la locomotora y la gente que llega y se va. Severi pintó la estación como un escenario de todos los días.",
   },
   {
     slug: "el-balneario",
@@ -32,18 +32,18 @@ const LUGARES = [
     slug: "la-cerveceria",
     titulo: "La cervecería",
     texto:
-      "La fachada, las chimeneas y los ciclistas pasando adelante. El paisaje industrial que le dio nombre a Quilmes en todo el país, visto por alguien que lo tenía cerca.",
+      "La fachada, las chimeneas y los ciclistas pasando adelante. El paisaje industrial que le dio nombre a Quilmes en todo el país.",
   },
 ];
 
 const PREGUNTAS = [
   {
     p: "¿Qué diferencia hay entre un grabado original y una lámina?",
-    r: "Un grabado original es obra hecha por el propio Severi: él dibujó la plancha o el taco y supervisó la impresión. Cada ejemplar está firmado y numerado a lápiz (por ejemplo, 12/50 es el ejemplar 12 de una tirada de 50). Una lámina es una reproducción de alta calidad de una pintura, autorizada por la familia.",
+    r: "Un grabado es obra gráfica impresa a partir de una plancha o un taco, en una tirada limitada y numerada: 12/50 es el ejemplar 12 de una tirada de 50. Una lámina es una reproducción de alta calidad de una pintura, autorizada por la familia.",
   },
   {
     p: "¿Las obras tienen certificado?",
-    r: "Sí. Cada grabado se entrega con un certificado de autenticidad firmado por la familia del artista, con los datos de la edición. Las láminas llevan un sello y un certificado de reproducción autorizada.",
+    r: "Sí. Cada obra se entrega con un certificado emitido por la familia del artista, con los datos de la pieza.",
   },
   {
     p: "¿Cómo se pagan?",
@@ -124,10 +124,10 @@ export default function Inicio() {
 
           <figure className="lg:col-span-4 lg:col-start-9" data-revelar>
             <div className="relative aspect-[6/5] overflow-hidden bg-white">
-              <Image src="/obras/estacion-quilmes-dibujo.jpg" alt="Dibujo a tinta de la estación de Quilmes, firmado por Aldo Severi" fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
+              <Image src="/obras/estacion-quilmes-dibujo.jpg" alt="Dibujo de Aldo Severi de la estación de Quilmes" fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" />
             </div>
             <figcaption className="mt-3 text-[0.85rem] text-gris">
-              <span className="font-serif text-tinta">Estación Quilmes</span>, tinta sobre papel. El dibujo fue la base de todo su trabajo.
+              Dibujo de la estación de Quilmes.
             </figcaption>
           </figure>
         </div>
@@ -156,10 +156,10 @@ export default function Inicio() {
           </div>
           <div className="self-end lg:col-span-5 lg:col-start-8">
             <p className="text-[1.1rem]">
-              Hechos por el propio Severi: aguafuertes, litografías y xilografías de tiradas cortas, firmadas y numeradas a
-              lápiz. Cuando un ejemplar se vende, no vuelve.
+              Aguafuertes, litografías y xilografías en tiradas cortas y numeradas. Cada ejemplar es único dentro de su
+              edición: cuando se vende, no vuelve.
             </p>
-            <p className="mt-3 text-[0.9rem] text-gris">Stock limitado · Con certificado de la familia</p>
+            <p className="mt-3 text-[0.9rem] text-gris">Stock limitado</p>
           </div>
         </div>
         <div className="mt-14 grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">
@@ -169,32 +169,11 @@ export default function Inicio() {
         </div>
       </section>
 
-      {/* 4 · LA REPRODUCCIÓN TIENE HISTORIA */}
-      <section className="mt-28 bg-papel-2 md:mt-40">
-        <div className="mx-auto grid max-w-[1320px] gap-10 px-5 py-20 md:px-10 md:py-28 lg:grid-cols-12" data-revelar>
-          <div className="lg:col-span-4">
-            <Numero n={3}>Un antecedente</Numero>
-            <div className="mt-6 h-1 w-16 bg-amarillo" />
-          </div>
-          <div className="lg:col-span-8">
-            <p className="font-serif text-[clamp(1.8rem,4.2vw,3.2rem)] leading-[1.12]">
-              Reproducir a Severi no es nuevo. Su óleo «Estación Quilmes» ya se editó en serigrafías en vida del artista,
-              con la supervisión de su esposa, Giugliana Fiorini.
-            </p>
-            <p className="mt-8 max-w-2xl text-tinta/80">
-              Las láminas de este sitio siguen ese criterio: cada reproducción la aprueba la familia, se imprime sobre papel
-              de algodón con tintas de pigmento y se entrega con certificado. La idea es que su obra siga circulando por las
-              casas de Quilmes, como él quería que circulara.
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* 5 · LÁMINAS */}
       <section id="laminas" className="mx-auto mt-28 max-w-[1320px] px-5 md:mt-40 md:px-10">
         <div className="grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <Numero n={4}>Reproducciones autorizadas</Numero>
+            <Numero n={3}>Reproducciones autorizadas</Numero>
             <h2 className="mt-6 font-serif text-[clamp(2.6rem,7vw,5rem)] leading-[0.95]">Láminas</h2>
           </div>
           <div className="self-end lg:col-span-5 lg:col-start-8">
@@ -229,7 +208,7 @@ export default function Inicio() {
       {/* 6 · EL QUILMES DE SEVERI */}
       <section id="quilmes" className="mt-28 bg-azul text-papel md:mt-40">
         <div className="mx-auto max-w-[1320px] px-5 py-20 md:px-10 md:py-32">
-          <Numero n={5} claro>
+          <Numero n={4} claro>
             Ribera, estación, cervecería
           </Numero>
           <h2 className="mt-6 max-w-4xl font-serif text-[clamp(2.6rem,7vw,5.4rem)] leading-[0.95]">El Quilmes de Severi</h2>
@@ -266,7 +245,7 @@ export default function Inicio() {
       {/* 7 · PREGUNTAS */}
       <section id="preguntas" className="mx-auto mt-28 grid max-w-[1320px] gap-10 px-5 md:mt-40 md:px-10 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <Numero n={6}>Antes de comprar</Numero>
+          <Numero n={5}>Antes de comprar</Numero>
           <h2 className="mt-6 font-serif text-[clamp(2.2rem,5vw,3.6rem)] leading-[1]">Autenticidad, envíos y pagos</h2>
         </div>
         <div className="lg:col-span-7 lg:col-start-6">

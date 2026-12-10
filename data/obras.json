@@ -14,7 +14,7 @@
       "precio": 420000,
       "tema": "tango",
       "imagen": null,
-      "descripcion": "El fuelle abierto y la cabeza gacha: una de las figuras que Severi volvió a dibujar toda su vida. Línea nerviosa, entintado profundo y el blanco del papel trabajando como luz."
+      "descripcion": "Un bandoneonista con el fuelle abierto. Línea nerviosa, entintado profundo y el blanco del papel trabajando como luz."
     },
     {
       "slug": "billar-del-bajo",
@@ -29,7 +29,7 @@
       "precio": 560000,
       "tema": "billares",
       "imagen": null,
-      "descripcion": "La mesa verde vista desde arriba, los tacos cruzados y los parroquianos esperando turno. El billar como escena social del barrio, uno de sus temas más queridos."
+      "descripcion": "La mesa de billar vista desde arriba, los tacos cruzados y los parroquianos esperando turno."
     },
     {
       "slug": "la-murga",
@@ -44,7 +44,7 @@
       "precio": 650000,
       "tema": "murga",
       "imagen": null,
-      "descripcion": "Taco de madera tallado a gubia: levitas, galeras y el bombo marcando el paso. La veta de la madera queda impresa y le da al carnaval un pulso casi sonoro."
+      "descripcion": "Levitas, galeras y el bombo marcando el paso. La veta de la madera queda impresa en el papel."
     },
     {
       "slug": "payaso-con-trompeta",
@@ -59,7 +59,7 @@
       "precio": 380000,
       "tema": "circo",
       "imagen": null,
-      "descripcion": "El circo de pueblo en clave melancólica. La aguatinta arma las sombras del rostro y la trompeta se recorta en blanco."
+      "descripcion": "Un payaso de circo con su trompeta. La aguatinta arma las sombras del rostro."
     },
     {
       "slug": "hinchada",
@@ -74,7 +74,7 @@
       "precio": 590000,
       "tema": "fútbol",
       "imagen": null,
-      "descripcion": "La tribuna como una sola masa de brazos y banderas. Impresa con dos tacos, negro y rojo, el año del Mundial de México."
+      "descripcion": "La tribuna como una sola masa de brazos y banderas, impresa en negro y rojo."
     },
     {
       "slug": "ribera-de-quilmes",
@@ -89,7 +89,7 @@
       "precio": 460000,
       "tema": "Quilmes",
       "imagen": null,
-      "descripcion": "El río ancho y marrón, los sauces y los pescadores de la costa. Quilmes mirado desde la orilla, con el horizonte bajo y el cielo enorme."
+      "descripcion": "El río ancho, los sauces y los pescadores de la costa, con el horizonte bajo y el cielo enorme."
     }
   ],
   "laminas": [
@@ -101,7 +101,7 @@
       "anio": null,
       "tema": "Quilmes",
       "imagen": "/obras/estacion-quilmes.jpg",
-      "descripcion": "La obra que ya se reprodujo en serigrafías en vida del artista, bajo la supervisión de su esposa, Giugliana Fiorini. El andén, el cartel de la estación, la locomotora llegando y la gente esperando, todo en un mismo color encendido.",
+      "descripcion": "El andén, el cartel de la estación, la locomotora llegando y la gente esperando, todo en un mismo color encendido.",
       "destacada": true
     },
     {
@@ -112,7 +112,7 @@
       "anio": null,
       "tema": "Quilmes",
       "imagen": "/obras/la-cerveceria.jpg",
-      "descripcion": "La fachada de la Cervecería Quilmes, las chimeneas y los ciclistas pasando adelante. El paisaje industrial que le dio nombre a la ciudad en todo el país."
+      "descripcion": "La fachada de la Cervecería Quilmes, las chimeneas y los ciclistas pasando adelante."
     },
     {
       "slug": "pareja-de-tango",
@@ -122,7 +122,7 @@
       "anio": null,
       "tema": "tango",
       "imagen": "/obras/pareja-de-tango.jpg",
-      "descripcion": "Dos figuras que son una sola, abrazadas en el baile. El tango según Severi: sin postal, con fuerza y con el color a pleno."
+      "descripcion": "Dos figuras que son una sola, abrazadas en el baile, con el color a pleno."
     },
     {
       "slug": "la-ribera-de-noche",
@@ -132,7 +132,7 @@
       "anio": null,
       "tema": "Quilmes",
       "imagen": "/obras/la-ribera-de-noche.jpg",
-      "descripcion": "El viejo muelle sobre el río, de noche, con la luna encendida y los reflejos que se desarman en el agua."
+      "descripcion": "Una construcción sobre el agua, de noche, con la luna encendida y los reflejos que se desarman en el río."
     },
     {
       "slug": "orquesta-tipica",
